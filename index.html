@@ -171,7 +171,7 @@ main{padding:0;margin:0}article{padding:0;border:0;break-before:page}article:fir
 <article id="login">
                 <div class="eyebrow">01 &nbsp; / &nbsp; Workspace &amp; access</div>
                 <h2>Signing in</h2><p>The sign-in screen separates password entry from Quick PIN. A verification code protects sign-in, and payment approvals and sensitive Super Admin decisions use a separate code.</p>
-                <ol><li>Enter your registered email or phone number and password. Use Quick PIN only if it is already set up.</li><li>Select Sign in and enter the latest code sent to your registered email when prompted.</li><li>If you forget your password, choose Forgot password. Use the latest recovery code within 15 minutes. Request a fresh code if your new password is rejected.</li></ol><aside><b>Check</b><span>Use your personal IMS PIN or password. If prompted after an access change, sign in again. Never include a password, PIN or verification code in a support ticket.</span></aside>
+                <ol><li>Enter your registered email or phone number and password. Use Quick PIN only if it is already set up.</li><li>Select Sign in and enter the latest code sent to your registered email when prompted. If the system cannot send a code, contact your administrator. If a resend fails, the previous code keeps its original expiry.</li><li>If you forget your password, choose Forgot password. Use the latest recovery code within 15 minutes. Request a fresh code if your new password is rejected.</li></ol><aside><b>Check</b><span>Use your personal IMS PIN or password. If prompted after an access change, sign in again. Never include a password, PIN or verification code in a support ticket.</span></aside>
                 <div class="screens"><figure class="desktop"><figcaption>Desktop view</figcaption>
                     <button class="zoom" aria-label="Enlarge Signing in on desktop">
                     <img width="1320" height="780" loading="lazy" src="images/login-desktop.jpg" decoding="async"
@@ -211,7 +211,7 @@ main{padding:0;margin:0}article{padding:0;border:0;break-before:page}article:fir
                          alt="User permissions on mobile. Account roles and individual menu rights"></button></figure></div><footer><a href="#branch">← Branches and currencies</a><a href="#settings">Login and finance settings →</a></footer></article><article id="settings">
                 <div class="eyebrow">05 &nbsp; / &nbsp; Workspace &amp; access</div>
                 <h2>Login and finance settings</h2><p>The settings screen groups email delivery, sign-in verification and the default USD exchange rate. Order-specific rates stay with their documents. Choose System health to check server availability and recent database delays.</p>
-                <ol><li>As a platform administrator, open System settings. For M-PESA diagnostics select a test organization, save the sandbox configuration and check the mode before testing.</li><li>Review the default ETB amount per USD. Use Update Exchange Rate only after Finance confirms the rate.</li><li>On a new order, check the contract currency and rate again before submitting it.</li></ol><aside><b>Check</b><span>Updating a default does not revalue an existing signed order. KES orders need the agreed ETB rate per shilling.</span></aside>
+                <ol><li>As a platform administrator, open System settings. Enter the approved SMTP host, STARTTLS port (usually 587), sender and account. Re-enter the password each time you save. Choose an organization, enter an approved test mailbox and select Send test email. Confirm receipt before inviting users.</li><li>Review the default ETB amount per USD. Use Update Exchange Rate only after Finance confirms the rate.</li><li>Check the currency and rate on a new order. For M-PESA tests, select a test organization and confirm sandbox mode first.</li></ol><aside><b>Check</b><span>A new installation needs explicit email settings to deliver sign-in codes. The saved password is never shown. Changing the default rate leaves signed orders unchanged.</span></aside>
                 <div class="screens"><figure class="desktop"><figcaption>Desktop view</figcaption>
                     <button class="zoom" aria-label="Enlarge Login and finance settings on desktop">
                     <img width="1320" height="780" loading="lazy" src="images/settings-desktop.jpg" decoding="async"
@@ -2470,7 +2470,7 @@ addEventListener('beforeprint',()=>all('.zoom img').forEach(i=>i.loading='eager'
       "title": "Signing in",
       "steps": [
         "Enter your registered email or phone number and password. Use Quick PIN only if it is already set up.",
-        "Select Sign in and enter the latest code sent to your registered email when prompted.",
+        "Select Sign in and enter the latest code sent to your registered email when prompted. If the system cannot send a code, contact your administrator. If a resend fails, the previous code keeps its original expiry.",
         "If you forget your password, choose Forgot password. Use the latest recovery code within 15 minutes. Request a fresh code if your new password is rejected."
       ],
       "note": "Use your personal IMS PIN or password. If prompted after an access change, sign in again. Never include a password, PIN or verification code in a support ticket."
